@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+  <style>
+    body { font-family: "Segoe UI", sans-serif; max-width: 520px; margin: 24px auto; padding: 0 16px; color: #262130; }
+    h1 { color: #6b2d73; }
+    input, select { display: block; width: 100%; box-sizing: border-box; padding: 7px; margin: 4px 0 12px; }
+    button { padding: 9px 18px; background: #6b2d73; color: #fff; border: 0; border-radius: 6px; }
+    td { border: 1px solid #999; padding: 7px; }
+    #msg { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form id="form">
+    <label>Full name</label><input name="name">
+    <label>Email</label><input name="email" type="email">
+    <label>Mobile number</label><input name="phone" maxlength="10">
+    <label>Course</label><select name="course"><option value="">Select</option><option>B.E. CSE</option><option>B.E. ECE</option></select>
+    <button>Register</button>
+  </form>
+  <p id="msg"></p>
+  <table id="result"></table>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
